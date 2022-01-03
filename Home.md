@@ -3,11 +3,12 @@ Welcome to the GoogleMeetMuteLights wiki!
 This project was to create some buttons to control mute status in google meet.
 
 Current status:
-* buttons send ctrl-d (will toggle mute on a focused google meet window)
-* lights turn on to show last status
+* Both buttons just send ctrl-d, will toggle mute on a focused google meet window.
+* Lights turn on to show last status
 
-Bugs/issues
-* lights do not reflect actual mute status
+Issues
+* No way to determine actual mute status, lights do not reflect actual mute status.
+* Chrome window must be focused
 
-Future status:
-* integration with Chrome extension to reflect actual mute status and send controls without focus
+Future:
+* Possibly integrate with some sort of Chrome extension to reflect actual mute status and send controls without focus
