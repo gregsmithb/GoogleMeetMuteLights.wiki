@@ -12,3 +12,6 @@ Issues
 
 Future:
 * Possibly integrate with some sort of Chrome extension to reflect actual mute status and send controls without focus
+
+Here's the box:
+<img src="https://github.com/gregsmithb/GoogleMeetMuteLights/blob/761d90ea987a7845993dec80632343ec75cb866a/images/mute_box.png">
